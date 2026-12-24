@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.1.2 시험판 (2026-12-23) |
+| 최신 버전 | 0.1.3 시험판 (2026-12-24) |
 | 설치 파일 크기 | 2.8MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.1.2-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.1.3-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -262,6 +262,7 @@ Get-FileHash .\VARAEDIT-0.1.2-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.1.3](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.3) | 2026-12-24 | 입력, 쪽 넘김, 저장이 빨라짐. 저장한 직후 원래 파일을 잠깐 남겨 두는 방식으로 바뀜 |
 | [0.1.2](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.2) | 2026-12-23 | 첫 공개 버전. 한글 고정폭 글꼴 D2Coding을 함께 넣어 한글 글자 사이가 벌어져 보이던 문제를 고침 |
 | 0.1.1 | 2026-12-23 | 공개 전 내부 버전. 큰 파일 찾기 색인, 치는 동안 찾기, 최근 파일, 닫은 탭 다시 열기, 화면 결함 수정 |
 | 0.1.0 | 2026-12-23 | 공개 전 내부 버전. 첫 윈도우 화면: 탭, 열 편집과 여러 커서, 찾기와 바꾸기, 한글 조합 입력, 로그 따라가기, 저장 안 한 내용 유지 |
