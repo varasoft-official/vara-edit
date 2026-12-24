@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.1.24 시험판 (2026-12-24) |
+| 최신 버전 | 0.1.25 시험판 (2026-12-24) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.1.24-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.1.25-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -147,9 +147,10 @@ Get-FileHash .\VARAEDIT-0.1.24-setup.exe -Algorithm SHA256
 
 | 단축키 | 하는 일 |
 |---|---|
-| Ctrl+F / Ctrl+H | 찾기 / 바꾸기 |
+| Ctrl+F / Ctrl+H | 찾기 / 바꾸기 (여러 줄을 고른 뒤 Ctrl+H 를 열면 그 범위 안에서만 모두 바꿈) |
 | F3 / Shift+F3 | 다음 / 이전 찾기 |
-| Ctrl+G | 줄로 가기 (`100-200` 처럼 적으면 그 줄들을 고름) |
+| Ctrl+F3 / Ctrl+Shift+F3 | 고른 말(없으면 커서가 놓인 낱말)의 다음 / 이전 것 바로 찾기 |
+| Ctrl+G | 줄로 가기 (`100-200` 처럼 적으면 그 줄들을 고름, `50%` 는 파일의 절반쯤, `+20` · `-20` 은 지금 줄에서) |
 | Ctrl+Shift+F | 여러 파일에서 찾기·바꾸기 |
 | Ctrl+Shift+L | 찾은 줄 모아 보기 |
 | Ctrl+F2 / F2 / Shift+F2 | 책갈피 놓기·빼기 / 다음 / 이전 책갈피 |
@@ -282,6 +283,7 @@ Get-FileHash .\VARAEDIT-0.1.24-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.1.25](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.25) | 2026-12-24 | 고른 범위 안에서만 모두 바꾸기 |
 | [0.1.24](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.24) | 2026-12-24 | Ctrl+F3 고른 말 바로 찾기 |
 | [0.1.23](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.23) | 2026-12-24 | 찾기에서 지금 몇 번째 결과인지 보이기 |
 | [0.1.22](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.22) | 2026-12-24 | 커서마다 번호 채우기 |
