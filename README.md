@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.1.5 시험판 (2026-12-24) |
+| 최신 버전 | 0.1.6 시험판 (2026-12-24) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.1.5-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.1.6-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -62,7 +62,7 @@ Get-FileHash .\VARAEDIT-0.1.5-setup.exe -Algorithm SHA256
 
 ### 아직 없거나 안 되는 것
 
-- 구문 강조, 인쇄, 플러그인은 없습니다.
+- 인쇄, 플러그인은 없습니다.
 - 줄 작업은 한 번에 1GB까지 됩니다. 여러 파일에서 찾기는 한 파일에서 2,000건까지, 모두 30만 줄까지 보여 줍니다.
 - 정규식은 앞뒤 살피기와 역참조를 지원하지 않습니다.
 - UTF-16 파일은 통째로 메모리에 올립니다.
@@ -257,7 +257,7 @@ Get-FileHash .\VARAEDIT-0.1.5-setup.exe -Algorithm SHA256
 [보기 > 파일 끝 따라가기]를 켜면 파일에 줄이 더해질 때마다 끝을 따라갑니다.
 
 **구문 강조가 되나요?**
-아직 없습니다. 여러 파일에서 찾기와 줄 정렬, 겹치는 줄 지우기는 0.1.4부터, 여러 파일에서 바꾸기와 책갈피는 0.1.5부터 들어 있습니다.
+0.1.6부터 됩니다. 많이 쓰는 프로그래밍 언어와 JSON, YAML, INI, HTML, XML, 마크다운, 로그 파일에 색을 입힙니다.
 
 **사용법을 더 보고 싶어요.**
 - [메모장에서 안 열리는 대용량 로그 파일 여는 법](https://edit.vara.co.kr/guides/open-large-log-file/)
@@ -270,6 +270,7 @@ Get-FileHash .\VARAEDIT-0.1.5-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.1.6](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.6) | 2026-12-24 | 구문 강조(코드·설정 파일·HTML·마크다운·로그) |
 | [0.1.5](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.5) | 2026-12-24 | 여러 파일에서 바꾸기, 찾은 줄 모아 보기, 책갈피, 로고 색 화면 |
 | [0.1.4](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.4) | 2026-12-24 | 여러 파일에서 찾기, 폴더 탐색, 줄 정렬과 겹치는 줄 지우기, 대문자·소문자 바꾸기 |
 | [0.1.3](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.3) | 2026-12-24 | 입력, 쪽 넘김, 저장이 빨라짐. 저장한 직후 원래 파일을 잠깐 남겨 두는 방식으로 바뀜 |
