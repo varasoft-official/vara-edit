@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.1.62 시험판 (2026-12-25) |
+| 최신 버전 | 0.1.63 시험판 (2026-12-25) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.1.62-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.1.63-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -288,6 +288,7 @@ Get-FileHash .\VARAEDIT-0.1.62-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.1.63](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.63) | 2026-12-25 | 매크로: 한 번 한 일을 기록해 되풀이 |
 | [0.1.62](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.62) | 2026-12-25 | 고른 글 바꾸기: Base64, URL 인코딩, 유닉스 시각 |
 | [0.1.61](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.61) | 2026-12-25 | 표 파일의 칸 통계 |
 | [0.1.60](https://github.com/varasoft-official/vara-edit/releases/tag/v0.1.60) | 2026-12-25 | 표 파일을 칸 기준으로 정렬 |
