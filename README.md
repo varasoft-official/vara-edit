@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.2.50 시험판 (2026-12-26) |
+| 최신 버전 | 0.2.51 시험판 (2026-12-26) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.2.50-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.2.51-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.2.50-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.2.51](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.51) | 2026-12-26 | CSV ↔ 마크다운 표 |
 | [0.2.50](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.50) | 2026-12-26 | 전각을 반각으로 |
 | [0.2.49](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.49) | 2026-12-26 | 잇달은 빈칸을 하나로 |
 | [0.2.48](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.48) | 2026-12-26 | 천 단위 쉼표 |
