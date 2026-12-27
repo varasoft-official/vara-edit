@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.2.97 시험판 (2026-12-27) |
+| 최신 버전 | 0.2.98 시험판 (2026-12-27) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.2.97-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.2.98-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.2.97-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.2.98](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.98) | 2026-12-27 | 잘못 적은 날짜 찾기 |
 | [0.2.97](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.97) | 2026-12-27 | 줄 앞의 번호·글머리 기호 떼기 |
 | [0.2.96](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.96) | 2026-12-27 | 메일 주소·웹 주소만 뽑기 |
 | [0.2.95](https://github.com/varasoft-official/vara-edit/releases/tag/v0.2.95) | 2026-12-27 | 표를 HTML 표로 |
