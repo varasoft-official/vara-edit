@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.3.44 시험판 (2026-12-28) |
+| 최신 버전 | 0.3.45 시험판 (2026-12-28) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.3.44-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.3.45-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.3.44-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.3.45](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.45) | 2026-12-28 | 아주 긴 한 줄에서 커서가 많을 때 멈추지 않습니다 |
 | [0.3.44](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.44) | 2026-12-28 | 커서가 아주 많을 때의 움직임이 빨라졌습니다 |
 | [0.3.43](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.43) | 2026-12-28 | 여러 곳을 고친 큰 파일이 빨라졌습니다 |
 | [0.3.42](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.42) | 2026-12-28 | 설치·제거 화면의 글을 다듬었습니다 |
