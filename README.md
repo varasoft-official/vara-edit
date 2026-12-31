@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.3.98 시험판 (2027-01-01) |
+| 최신 버전 | 0.3.99 시험판 (2027-01-01) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.3.98-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.3.99-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.3.98-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.3.99](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.99) | 2027-01-01 | 큰 문서에서 날짜 표기 바꾸기 |
 | [0.3.98](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.98) | 2027-01-01 | 큰 표를 JSON·SQL·줄 묶음으로 바꾸기가 빨라짐 |
 | [0.3.97](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.97) | 2027-01-01 | 한글 금액으로 바꿀 때 날짜는 그대로 |
 | [0.3.96](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.96) | 2027-01-01 | 큰 문서에서 HTML 글자·요일·면적·한글 금액 바꾸기 |
