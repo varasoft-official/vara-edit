@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.3.81 시험판 (2026-12-31) |
+| 최신 버전 | 0.3.82 시험판 (2026-12-31) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.3.81-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.3.82-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.3.81-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.3.82](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.82) | 2026-12-31 | 큰 로그에서 찾은 줄만 뽑아내기 |
 | [0.3.81](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.81) | 2026-12-31 | 큰 문서의 정렬을 여섯 가지 모두 |
 | [0.3.80](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.80) | 2026-12-31 | 1GB 가 넘는 문서도 줄을 정렬합니다 |
 | [0.3.79](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.79) | 2026-12-31 | 1GB 가 넘는 문서도 겹친 줄을 지웁니다 |
