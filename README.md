@@ -11,7 +11,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 | 종류 | 윈도우용 대용량 텍스트 에디터 |
 | 가격 | 무료(시험판, 회사에서도 무료), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 최신 버전 | 0.3.86 시험판 (2026-12-31) |
+| 최신 버전 | 0.3.87 시험판 (2026-12-31) |
 | 설치 파일 크기 | 2.9MB |
 | 만든 곳 | 주식회사 바라소프트 (대전) |
 | 홈페이지 | https://edit.vara.co.kr |
@@ -33,7 +33,7 @@ VARA EDIT는 주식회사 바라소프트가 만들었습니다. 열 편집과 �
 - 받은 파일이 바뀌지 않았는지는 각 릴리스 본문에 적힌 SHA-256 값으로 확인할 수 있습니다. PowerShell에서 다음과 같이 봅니다.
 
 ```powershell
-Get-FileHash .\VARAEDIT-0.3.86-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAEDIT-0.3.87-setup.exe -Algorithm SHA256
 ```
 
 홈페이지 https://edit.vara.co.kr 에서도 설치판을 받을 수 있습니다.
@@ -291,6 +291,7 @@ Get-FileHash .\VARAEDIT-0.3.86-setup.exe -Algorithm SHA256
 
 | 버전 | 날짜 | 요약 |
 |---|---|---|
+| [0.3.87](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.87) | 2026-12-31 | 1GB 가 넘는 UTF-16 파일 열기, 큰 XML 다루기, 큰 글의 괄호 짝 검사 |
 | [0.3.86](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.86) | 2026-12-31 | 큰 파일의 인코딩 바꾸기와 개인정보 가리기, 큰 표 다루기 |
 | [0.3.85](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.85) | 2026-12-31 | 큰 JSON 펴기, 메모리가 모자랄 때 더 안전하게 |
 | [0.3.84](https://github.com/varasoft-official/vara-edit/releases/tag/v0.3.84) | 2026-12-31 | 큰 로그에서 같은 줄 세기, 큰 표에서 값마다 줄 수 세기 |
